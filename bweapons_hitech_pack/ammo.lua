@@ -4,8 +4,8 @@ bweapons.register_ammo({
     texture = "bweapons_hitech_pack_rail_gun_slug.png",
     recipe={
         {
-            {'', 'technic:uranium0_ingot', ''},
-            {'', 'technic:uranium0_ingot', ''},
+            {'', 'basic_materials:energy_crystal_simple', ''},
+            {'', 'basic_materials:energy_crystal_simple', ''},
             {'', 'default:steel_ingot', ''}
         },
     },
@@ -18,9 +18,9 @@ bweapons.register_ammo({
     texture = "bweapons_hitech_pack_missile.png",
     recipe={
         {
-            {'technic:carbon_plate', 'technic:silicon_wafer', 'technic:carbon_plate'},
+            {'techage:ta4_carbon_fiber', 'techage:ta4_silicon_wafer', 'techage:ta4_carbon_fiber'},
             {'tnt:gunpowder', 'tnt:gunpowder', 'tnt:gunpowder'},
-            {'technic:stainless_steel_ingot', 'technic:coal_dust', 'technic:stainless_steel_ingot'}
+            {'techage:meridium_ingot', 'techage:graphite_powder', 'techage:meridium_ingot'}
         },
     },
     amount = 1,

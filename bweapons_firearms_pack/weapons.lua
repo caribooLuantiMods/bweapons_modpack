@@ -29,8 +29,8 @@ bweapons.register_weapon({
     hit_sound_gain = 1,
     recipe = {
         {
-            {'', 'technic:stainless_steel_ingot', ''},
-            {'', 'technic:carbon_plate', 'technic:stainless_steel_ingot'},
+            {'', 'default:steel_ingot', ''},
+            {'', 'basic_materials:gear_steel', 'default:steel_ingot'},
             {'', '', 'group:wood'}
         },
     },
@@ -67,8 +67,8 @@ bweapons.register_weapon({
     hit_sound_gain = 1,
     recipe = {
         {
-            {'technic:stainless_steel_ingot', 'technic:stainless_steel_ingot', ''},
-            {'group:wood', 'technic:carbon_plate', 'technic:stainless_steel_ingot'},
+            {'default:steel_ingot', 'default:steel_ingot', ''},
+            {'group:wood', 'basic_materials:gear_steel', 'default:steel_ingot'},
             {'', 'group:wood', 'group:wood'}
         },
     },
@@ -106,8 +106,8 @@ bweapons.register_weapon({
     hit_sound_gain = 1,
     recipe = {
         {
-            {'technic:stainless_steel_ingot', 'technic:stainless_steel_ingot', 'group:wood'},
-            {'technic:stainless_steel_ingot', 'technic:stainless_steel_ingot', 'technic:composite_plate'},
+            {'default:steel_ingot', 'default:steel_ingot', 'group:wood'},
+            {'default:steel_ingot', 'default:steel_ingot', 'basic_materials:gear_steel'},
             {'', 'group:wood', 'group:wood'}
         },
     },
@@ -145,8 +145,8 @@ bweapons.register_weapon({
     hit_sound_gain = 1,
     recipe = {
         {
-            {'technic:stainless_steel_ingot', 'technic:stainless_steel_ingot', ''},
-            {'technic:composite_plate', 'group:wood', 'technic:stainless_steel_ingot'},
+            {'default:steel_ingot', 'default:steel_ingot', ''},
+            {'basic_materials:gear_steel', 'group:wood', 'default:steel_ingot'},
             {'', 'group:wood', 'group:wood'}
         },
     },
@@ -191,9 +191,9 @@ bweapons.register_weapon({
     end,
     recipe = {
         {
-            {'technic:stainless_steel_ingot', 'technic:stainless_steel_ingot', 'technic:composite_plate'},
-            {'technic:stainless_steel_ingot', 'technic:stainless_steel_ingot', 'technic:composite_plate'},
-            {'technic:coal_dust', 'group:wood', 'group:wood'}
+            {'default:steel_ingot', 'default:steel_ingot', 'basic_materials:plastic_sheet'},
+            {'default:steel_ingot', 'default:steel_ingot', 'basic_materials:plastic_sheet'},
+            {'techage:graphite_powder', 'basic_materials:plastic_strip', 'basic_materials:plastic_strip'}
         },
     },
 })

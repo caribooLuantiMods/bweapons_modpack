@@ -4,9 +4,9 @@ bweapons.register_ammo({
     texture = "bweapons_firearms_pack_pistol_round.png",
     recipe = {
         {
-            {'', 'technic:lead_ingot', ''},
+            {'', 'default:copper_ingot', ''},
             {'', 'tnt:gunpowder', ''},
-            {'', 'technic:brass_ingot', ''},
+            {'', 'basic_materials:brass_ingot', ''},
         },
     },
     amount = 8,
@@ -18,9 +18,9 @@ bweapons.register_ammo({
     texture = "bweapons_firearms_pack_rifle_round.png",
     recipe = {
         {
-            {'', 'technic:lead_ingot', ''},
-            {'technic:stainless_steel_ingot', 'tnt:gunpowder', 'technic:stainless_steel_ingot'},
-            {'', 'technic:brass_ingot', ''},
+            {'', 'default:copper_ingot', ''},
+            {'default:steel_ingot', 'tnt:gunpowder', 'default:steel_ingot'},
+            {'', 'basic_materials:brass_ingot', ''},
         }
     },
     amount = 8,
@@ -32,9 +32,9 @@ bweapons.register_ammo({
     texture = "bweapons_firearms_pack_shotgun_shell.png",
     recipe = {
         {
-            {'', 'technic:lead_dust', ''},
+            {'', 'techage:iron_powder', ''},
             {'basic_materials:plastic_sheet', 'tnt:gunpowder', 'basic_materials:plastic_sheet'},
-            {'', 'technic:brass_ingot', ''},
+            {'', 'basic_materials:brass_ingot', ''},
         }
     },
     amount = 8,
@@ -46,9 +46,9 @@ bweapons.register_ammo({
     texture = "bweapons_firearms_pack_grenade.png",
     recipe = {
         {
-            {'technic:coal_dust', 'technic:lead_ingot', 'technic:coal_dust'},
+            {'techage:graphite_powder', 'default:copper_ingot', 'techage:graphite_powder'},
             {'tnt:gunpowder', 'tnt:gunpowder', 'tnt:gunpowder'},
-            {'technic:brass_ingot', 'technic:brass_ingot', 'technic:brass_ingot'},
+            {'basic_materials:brass_ingot', 'basic_materials:brass_ingot', 'basic_materials:brass_ingot'},
         }
     },
     amount = 4,

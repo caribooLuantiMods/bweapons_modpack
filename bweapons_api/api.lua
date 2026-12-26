@@ -233,8 +233,8 @@ end
 function bweapons.register_weapon(def)
 
     --Stop registration if mod requirements are not met or not enough definition fields
-    if def.has_durability and not minetest.get_modpath("technic") and def.requires_technic then
-        minetest.log("error", "Technic modpack is required for technic-powered weapons!")
+    if def.has_durability and not minetest.get_modpath("techage") and def.requires_technic then
+        minetest.log("error", "Techage modpack is required for techage-powered weapons!")
         return
     end
 
@@ -421,6 +421,7 @@ function bweapons.register_weapon(def)
                 if def.requires_technic then
                     meta.charge = meta.charge - technic_charge_per_use
                     technic.set_RE_wear(itemstack, meta.charge, technic_charge)
+
                     itemstack:set_metadata(minetest.serialize(meta))
                 else
                     local wear = itemstack:get_wear()
@@ -650,7 +651,7 @@ function bweapons.register_weapon(def)
         technic.register_power_tool(def.name, technic_charge)
     end
 
-        --Register a new craft to repair the tool with it, if defined
+    --Register a new craft to repair the tool with it, if defined
     if def.repair_with then
         minetest.register_craft({
             type = "shapeless",

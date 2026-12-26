@@ -38,9 +38,9 @@ bweapons.register_weapon({
         end,
     recipe={
         {
-            {'technic:stainless_steel_ingot', 'technic:stainless_steel_ingot', 'technic:composite_plate'},
-            {'technic:stainless_steel_ingot', 'technic:stainless_steel_ingot', 'technic:composite_plate'},
-            {'', '', 'technic:composite_plate'}
+            {'techage:meridium_ingot', 'techage:meridium_ingot', 'techage:ta4_carbon_fiber'},
+            {'techage:meridium_ingot', 'techage:meridium_ingot', 'techage:ta4_carbon_fiber'},
+            {'', 'techage:ta4_ramchip', 'techage:ta4_carbon_fiber'}
         },
     },
 })
@@ -51,8 +51,9 @@ bweapons.register_weapon({
     texture = "bweapons_hitech_pack_particle_gun.png",
     has_durability = true,
     uses = 64,
-    requires_technic = true,
-    technic_charge = 100000,
+    custom_charge = true,
+    repair_with = "basic_materials:energy_crystal_simple",
+    repair_uses = 64,
     hitscan = true,
     distance = 40,
     damage = 8,
@@ -86,9 +87,9 @@ bweapons.register_weapon({
     hit_sound_gain = 0.15,
     recipe={
         {
-            {'default:diamond', 'technic:doped_silicon_wafer', 'technic:red_energy_crystal'},
-            {'technic:hv_transformer', 'technic:hv_transformer', 'technic:stainless_steel_ingot'},
-            {'', '', 'technic:stainless_steel_ingot'}
+            {'default:diamond', 'techage:ta4_silicon_wafer', 'basic_materials:energy_crystal_simple'},
+            {'techage:ta4_transformer', 'techage:ta4_transformer', 'default:steel_ingot'},
+            {'', '', 'default:steel_ingot'}
         },
     },
 })
@@ -99,8 +100,9 @@ bweapons.register_weapon({
     texture = "bweapons_hitech_pack_laser_gun.png",
     has_durability = true,
     uses = 128,
-    requires_technic = true,
-    technic_charge = 350000,
+    custom_charge = true,
+    repair_with = "basic_materials:energy_crystal_simple",
+    repair_uses = 64,
     hitscan = true,
     distance = 100,
     damage = 15,
@@ -134,9 +136,9 @@ bweapons.register_weapon({
     hit_sound_gain = 0.15,
     recipe={
         {
-            {'default:mese', 'default:obsidian_glass', 'technic:green_energy_crystal'},
-            {'technic:hv_transformer', 'technic:hv_transformer', 'technic:composite_plate'},
-            {'', '', 'technic:stainless_steel_ingot'}
+            {'techage:aluminum', 'techage:ta4_laser_emitter', 'techage:aluminum'},
+            {'techage:ta4_transformer', 'techage:ta4_transformer', 'techage:ta4_carbon_fiber'},
+            {'', '', 'default:steel_ingot'}
         },
     },
 })
@@ -147,8 +149,9 @@ bweapons.register_weapon({
     texture = "bweapons_hitech_pack_plasma_gun.png",
     has_durability = true,
     uses = 96,
-    requires_technic = true,
-    technic_charge = 500000,
+    custom_charge = true,
+    repair_with = "basic_materials:energy_crystal_simple",
+    repair_uses = 96,
     damage = 10,
     shot_amount = 5,
     spread = 0.18,
@@ -186,9 +189,9 @@ bweapons.register_weapon({
     projectile_visual_size = 0.5,
     recipe={
         {
-            {'default:diamondblock', 'default:obsidian_glass', 'technic:green_energy_crystal'},
-            {'technic:hv_transformer', 'technic:hv_transformer', 'technic:composite_plate'},
-            {'', '', 'technic:stainless_steel_ingot'}
+            {'techage:aluminum', 'techage:ta5_fr_nucleus', 'techage:aluminum'},
+            {'techage:ta4_transformer', 'techage:ta4_transformer', 'techage:ta4_carbon_fiber'},
+            {'', '', 'default:steel_ingot'}
         },
     },
 })
@@ -199,8 +202,9 @@ bweapons.register_weapon({
     texture = "bweapons_hitech_pack_rail_gun.png",
     has_durability = true,
     uses = 64,
-    requires_technic = true,
-    technic_charge = 500000,
+    custom_charge = true,
+    repair_with = "basic_materials:energy_crystal_simple",
+    repair_uses = 64,
     ammo_type = "bweapons_hitech_pack:rail_slug",
     hitscan = true,
     distance = 150,
@@ -231,9 +235,9 @@ bweapons.register_weapon({
         end,
     recipe={
         {
-            {'technic:copper_coil', 'technic:copper_coil', 'technic:composite_plate'},
-            {'technic:hv_transformer', 'technic:hv_transformer', 'technic:blue_energy_crystal'},
-            {'technic:copper_coil', 'technic:copper_coil', 'technic:composite_plate'}
+            {'basic_materials:copper_wire', 'basic_materials:copper_wire', 'techage:ta4_carbon_fiber'},
+            {'techage:ta5_aichip'    , 'techage:ta4_transformer'    , 'basic_materials:energy_crystal_simple'},
+            {'basic_materials:copper_wire', 'basic_materials:copper_wire', 'techage:ta4_carbon_fiber'}
         },
     },
 })
